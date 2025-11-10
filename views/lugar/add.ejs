@@ -1,0 +1,35 @@
+<%-include('../cabecalho.ejs')%>
+<h1>Adicionar Lugar</h1>
+<div>
+<a href="/lugar/lst">Listar</a>
+</div>
+<div>
+    <form  method="post">
+
+        <label>Nome:</label>
+        <input type="text" name="nome"><br>
+
+        <label>Descrição:</label>
+        <input type="text" name="descricao"><br>
+
+        <label>Localização:</label>
+        <input type="text" name="localizacao"><br>
+
+    <!--<label>Classificacao</label>
+        <select name="classificacao" id="classificacao">
+            <option value=""></option>
+            <option value="livre">Livre</option>
+            <option value="+10">+10</option>
+            <option value="+12">+12</option>
+            <option value="+14">+14</option>
+            <option value="+16">+16</option>
+            <option value="+18">+18</option>
+        </select>-->
+
+       
+        <button type="submit">Criar</button>
+        
+    </form>
+</div>
+
+<%-include('../rodape.ejs')%>
